@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #334155;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Layout */
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Sidebar - Dark Professional */
+.sidebar {
+    width: 280px;
+    background-color: #0f172a;
+    border-right: 1px solid #1e293b;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+}
+
+.brand-logo h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #f8fafc;
+    margin: 0 0 4px 0;
+    letter-spacing: -0.5px;
+}
+
+.brand-logo p {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin: 0 0 40px 0;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.control-group label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #94a3b8;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    font-size: 0.7rem;
+    color: #64748b;
+    line-height: 1.5;
+    padding-top: 16px;
+    border-top: 1px solid #1e293b;
+}
+
+/* Main Content - Light */
+.main-content {
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+    padding: 32px 40px;
+    overflow-y: auto;
+    background-color: #f8fafc;
+}
+
+.page-header {
+    margin-bottom: 24px;
+}
+
+.page-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+}
+
+.page-header p {
+    font-size: 0.875rem;
+    color: #64748b;
+    margin: 0;
+}
+
+/* Grid System */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.wide-card {
+    grid-column: span 3;
+}
+
+/* Professional Cards */
+.kpi-card, .card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+    transition: box-shadow 0.2s ease;
+}
+
+.kpi-card:hover, .card:hover {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.kpi-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.kpi-card p {
+    font-size: 0.75rem;
+    color: #64748b;
+    font-weight: 600;
+    margin: 0 0 4px 0;
+}
+
+.kpi-card h2 {
+    font-size: 1.5rem;
+    color: #0f172a;
+    font-weight: 700;
+    margin: 0;
+}
+
+.chart-header {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Custom Dropdown Overrides - Dark Theme for Sidebar */
+.Select-control {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    border-radius: 6px !important;
+    height: 38px;
+    box-shadow: none !important;
+}
+
+.Select-control:hover {
+    border-color: #475569 !important;
+}
+
+.Select.has-value.Select--single > .Select-control .Select-value .Select-value-label, 
+.Select.has-value.is-pseudo-focused.Select--single > .Select-control .Select-value .Select-value-label {
+    color: #f8fafc !important;
+    line-height: 36px;
+    font-size: 0.875rem;
+}
+
+.Select-input > input {
+    color: #f8fafc !important;
+    background: transparent !important;
+    line-height: 36px;
+}
+
+.Select-menu-outer {
+    background-color: #1e293b !important;
+    border: 1px solid #334155 !important;
+    border-radius: 6px !important;
+    margin-top: 4px;
+    overflow: hidden;
+    z-index: 9999 !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3) !important;
+}
+
+.Select-menu {
+    background-color: #1e293b !important;
+}
+
+.Select-option, .VirtualizedSelectOption {
+    background-color: #1e293b !important;
+    color: #cbd5e1 !important;
+    padding: 10px 14px !important;
+    font-size: 0.875rem;
+}
+
+.Select-option.is-focused, .Select-option:hover, .VirtualizedSelectFocusedOption {
+    background-color: #2563eb !important;
+    color: #ffffff !important;
+}
+
+.Select-arrow-zone, .Select-clear-zone {
+    color: #64748b !important;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+    .wide-card {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 900px) {
+    .app-container {
+        flex-direction: column;
+        overflow-y: auto;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid #1e293b;
+        padding: 24px;
+    }
+    .main-content {
+        overflow-y: visible;
+        padding: 24px;
+    }
+}
